@@ -13,4 +13,6 @@ precio_en: From €15
 descripcion: Tres humoristas comparten escenario en una noche de monólogos.
 descripcion_en: Three comedians share the stage for a night of stand-up.
 fuente: Ecoentradas | https://www.ecoentradas.com/elegirsesion/3355
+imagen: img/agenda/2027-01-30-los-3-tenores-tias.jpg
+credito: Foto: Ecoentradas
 ---
